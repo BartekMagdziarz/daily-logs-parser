@@ -1,0 +1,35 @@
+DZIEŃ 20
+ 
+ Produkcja sody kalcynowanej przez większą część doby powyżej planu TE, jednak zakłócona poważnym incydentem na sieci parowej. W ruchu trzy ciągi technologiczne i kotły na EC. O 07:15 nastąpiła nagła awaria głównego zaworu pary na K-4, co spowodowało gwałtowny spadek ciśnienia w całej sieci 0,3 MPa i awaryjne wyłączenie dwóch ciągów technologicznych. Produkcja przez 4 godziny ograniczona do minimalnego poziomu na jednym ciągu. Prace naprawcze na zaworze trwały do 11:30. Po ustabilizowaniu ciśnienia pary rozpoczęto ponowne uruchamianie ciągów. Od 12:00 do 14:00 ograniczenie produkcji z powodu problemów z uruchomieniem młyna nr 2 na K-1 po postoju awaryjnym (stwierdzono uszkodzenie sprzęgła, które wymieniono). Niesprawna przepustnica regulacyjna (strona AKP) na wejściu wody surowej do cyrkulatora Ø23 wymagała ręcznego sterowania przez całą zmianę (obejście otwarte na 50-70%). FT L w planowym postoju od 08:00, postój przedłużony do 11:30 z powodu konieczności wymiany uszkodzonego sita na bębnie. W czasie postoju FT L w ruchu tylko jeden filtr bębnowy, co ograniczyło wydajność. Od 07:15 do 12:00 w postoju ciąg destylacyjno-absorpcyjny G i H. Kalcynatory SHP S i SHP T zatrzymały się o 07:15 w wyniku zaniku pary. Po przywróceniu pary, SHP S uruchomiono o 12:10, jednak na SHP T stwierdzono dodatkowo awarię napędu wolnych obrotów. Naprawa trwała do 14:00. SHP U w postoju od 15:00 do 18:20 – awaria przenośnika F1.11006 U (pęknięcie ogniwa łańcucha). Wymiana fragmentu łańcucha i ponowne napięcie zajęły ponad 3 godziny. O 05:15 uruchomiono TBS 9 i odstawiono TBS 8 (osiągnięcie limitu godzin pracy do przeglądu). TBS 8 – rozpoczęto planowy przegląd. DV U w trakcie wypłukiwania obrostów. Paliwo do zasobników pieców (koks/antracyt) podawane w proporcji 100/0,0%.
+ Przepływ solanki surowej z Kopalni Południowa – 405 m³/h. Zapas operacyjny solanki w zbiornikach – 3 350 m³. Stany wody amoniakalnej w magazynie 345 m³.
+ 
+ W ruchu jeden aparat III°. Stacja wyparna w ruchu od 02:00, aparat IV0 od 11:30.
+ Na zmianie dziennej przeprowadzono inspekcję wideo rurociągu płynu z żożera z FT L, stwierdzono znaczne nagromadzenie osadów.
+ Chlorek wapnia – 46 Mg.
+ W ruchu jeden aparat III°. Stacja wyparna w ruchu od 02:00, aparat IV0 od 11:30.
+ Hopkalit
+ Produkcja zgodnie z planem.
+ 
+ DZIEŃ 21
+ 
+ Produkcja sody kalcynowanej przez całą dobę niestabilna i poniżej planu operacyjnego z powodu powtarzających się problemów z pracą kalcynacji. W ruchu trzy ciągi technologiczne i kotły na EC. Od 02:00 do 07:00 produkcja ograniczona do ilości pary z 2 kotłów – awaria pompy próżniowej na K-2. Po wymianie uszczelnienia mechanicznego pompa została uruchomiona, jednak po godzinie pracy nastąpiło ponowne zatrzymanie z powodu przegrzewania się łożysk. Konieczna była wymiana całego zespołu łożyskowego, co wydłużyło postój do 07:00. Od 09:00 do 12:30 praca całej instalacji ograniczona do możliwości obciążenia dwóch kalcynatorów. Ciśnienie pary 0,3 MPa z EC w miarę stabilne, z pojedynczymi spadkami do 0,18 MPa. Przepustnica regulacyjna na wejściu wody surowej do cyrkulatora Ø25 (strona AKP) działała niestabilnie, co powodowało wahania przepływu; o 14:00 podjęto decyzję o przejściu na obejście (otwarte na 50%) i zgłoszono awarię do serwisu AKP. FT M w postoju od 07:30 do 09:30 – czyszczenie rurociągu płynu z żożera na filtr oraz wymiana uszczelki na pompie M10 M. Od 09:00 w postoju awaryjnym SHP V – stwierdzono pęknięcie spawu na pierścieniu oporowym. Prace spawalnicze i kontrolne trwały do 12:30. W tym czasie kalcynator SHP W pracował z maksymalnym obciążeniem. Zatrzymanie SHP V spowodowało również konieczność odstawienia ciągu destylacyjno-absorpcyjnego H na ten sam okres. Przenośnik G1.12006 X zatrzymał się o 16:15 (zerwana śruba na bezpieczniku mechanicznym), co spowodowało zatrzymanie SHP X na 45 minut. O 03:00 uruchomiono TBS 11 i odstawiono TBS 10 (głośna praca, podejrzenie uszkodzenia łopatek). TBS 10 – zaplanowano inspekcję wirnika. DV X w trakcie wypłukiwania obrostów. Paliwo do zasobników pieców (koks/antracyt) podawane w proporcji 100/0,0%.
+ Przepływ solanki surowej z Kopalni Północna – 415 m³/h. Zapas operacyjny solanki w zbiornikach – 3 400 m³. Stany wody amoniakalnej w magazynie 350 m³.
+ 
+ W ruchu jeden aparat III°. Stacja wyparna w ruchu od 02:30, aparat IV0 od 10:00.
+ Na zmianie nocnej odnotowano problemy z jakością sody (podwyższona zawartość chlorków), co wymagało korekty parametrów procesu.
+ Chlorek wapnia – 42 Mg.
+ W ruchu jeden aparat III°. Stacja wyparna w ruchu od 02:30, aparat IV0 od 10:00.
+ Hopkalit
+ Produkcja zgodnie z planem.
+ 
+ DZIEŃ 22
+ 
+ Produkcja sody kalcynowanej przez większość doby na poziomie planu TE, jednak z długim, kilkugodzinnym postojem jednego z ciągów technologicznych. W ruchu trzy ciągi technologiczne i kotły na EC. Od 04:00 do 11:30 produkcja ograniczona do dwóch ciągów z powodu złożonej awarii na ciągu I. O 04:00 nastąpiło awaryjne zatrzymanie pompy kondensatu na K-1. Po ponownym uruchomieniu pompa pracowała niestabilnie, wyłączając się co kilkanaście minut. Diagnostyka trwała ponad dwie godziny; stwierdzono uszkodzenie wewnętrzne w silniku elektrycznym. Wymiana silnika trwała od 07:00 do 11:00. Od 13:00 do 13:50 ograniczenie produkcji do jednego kalcynatora – awaria śluzy H1.13008 C (zablokowanie spowodowane ciałem obcym, usunięcie blokady, wymiana śruby mocującej). Okresowo niestabilne ciśnienie pary 0,3 MPa z EC – spadki z 0,27 do 0,18 MPa. Przepustnica regulacyjna na wejściu wody surowej do cyrkulatora Ø26 – obejście otwarte na 60% z powodu trwających prac kalibracyjnych przez służby AKP. FT N w postoju od 09:00 do 11:00 – czyszczenie rurociągu płynu z żożera na filtr. Kalcynatory SHP Y i SHP Z zatrzymały się o 10:10 z powodu chwilowego zaniku napięcia na rozdzielni. Po przywróceniu napięcia, SHP Y uruchomiono o 10:30. Na SHP Z wystąpił problem z komunikacją ze sterownikiem PLC, co opóźniło jego start do 11:15. Przenośnik H1.13006 AA pracował niestabilnie przez całą zmianę (nierównomierny przesuw taśmy). O 17:00 podjęto decyzję o zatrzymaniu i przeprowadzeniu prac regulacyjnych, co spowodowało postój SHP AA na 90 minut. O 05:00 uruchomiono TBS 13 i odstawiono TBS 12 (planowy przegląd). DV AA w trakcie wypłukiwania obrostów. Paliwo do zasobników pieców (koks/antracyt) podawane w proporcji 100/0,0%.
+ Przepływ solanki surowej z Kopalni Zachodnia – 390 m³/h. Zapas operacyjny solanki w zbiornikach – 3 250 m³. Stany wody amoniakalnej w magazynie 335 m³.
+ 
+ W ruchu jeden aparat III°. Stacja wyparna w ruchu od 03:30, aparat IV0 od 11:00.
+ Na zmianie dziennej przeprowadzono czyszczenie chemiczne wymiennika ciepła na ciągu destylacyjno-absorpcyjnym I.
+ Chlorek wapnia – 39 Mg.
+ W ruchu jeden aparat III°. Stacja wyparna w ruchu od 03:30, aparat IV0 od 11:00.
+ Hopkalit
+ Produkcja zgodnie z planem.
